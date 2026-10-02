@@ -4,7 +4,7 @@
 
 I code primarily in Python and SQL. </br>
 </br>
-Preferred work location(s): Boston, Seattle, San Francisco Bay Area
+Preferred work location(s): Boston, New York, San Francisco Bay Area
 
 #### 📫 How to reach me:
 
