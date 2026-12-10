@@ -2,7 +2,7 @@
 
 👋 Hi, I’m Kate! 
 
-I code primarily in Python and SQL. </br>
+I code primarily in Python and SQL-- and usually for money, so most of my work is private. Ask me about my work! </br>
 </br>
 Preferred work location(s): Remote - Boston, San Francisco Bay Area
 
